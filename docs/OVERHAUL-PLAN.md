@@ -692,11 +692,11 @@ Studio 验证了：书源术语 >> AI 推测术语。生成的图像更写实、
 - 方法论框架中的术语（"认知脚手架"、"steel-man"）会激活 LLM 训练数据中的学术/专业区域
 - framework.yaml 中使用精确方法论术语，比散文描述（"写清楚一点"）更能压缩 LLM 输出空间
 
-### 4. 闭环反馈（对标 Studio A/B 验证 + promote）
+### 4. 反馈回流（对标 Studio A/B 验证 + promote）
 
 Studio: vote → sync → promote → compose（术语验证后提升为主动用词）
 
-我们需要建立等价闭环：
+我们需要建立等价反馈流程：
 
 ```
 publish → 效果数据（阅读量/停留时间/评论）

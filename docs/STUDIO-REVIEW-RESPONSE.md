@@ -79,15 +79,15 @@ class SynthesisOutput:
 
 ---
 
-### 4. 闭环反馈信噪比 ✅ 接受
+### 4. 反馈回流信噪比 ✅ 接受
 
 **问题**：用自然流量（阅读量）反推 framework 好坏，信噪比低。
 
-**方案**：闭环分两阶段
+**方案**：反馈分两阶段
 - Phase 1：只做"发布数据看板"（观察，不调参）
 - Phase 2：等有足够样本能分层归因时，再接入 preset 调整
 
-**写入位置**：OVERHAUL-PLAN.md 闭环反馈段落修订。
+**写入位置**：OVERHAUL-PLAN.md 反馈回流段落修订。
 
 ---
 
@@ -155,7 +155,7 @@ class SynthesisOutput:
 | P0 | OVERHAUL-PLAN 契约字段改 concept→semantic_intent | elementary |
 | P1 | ROADMAP Phase 2 验收标准修订（覆盖率） | elementary |
 | P1 | ROADMAP 新增 T-022 标注评审 | elementary |
-| P1 | OVERHAUL-PLAN 闭环反馈分阶段 | elementary |
+| P1 | OVERHAUL-PLAN 反馈回流分阶段 | elementary |
 | P2 | Studio 建立 style→mood 对照表 | Studio |
 | P2 | OVERHAUL-PLAN Phase 4 解耦条件强化 | elementary |
 

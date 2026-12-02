@@ -98,7 +98,7 @@
 - **用途**: 供 writer prompt 强调这些独特素材；供 T-013 评分使用
 - **验证**: 跑 3 个 keyword 的 research，检查 unique_claims 是否合理标记
 
-### M2 — 本月完成（系统闭环）
+### M2：本月完成（系统全流程）
 
 #### T-006: 新增 check_style_compliance() 评分
 - **位置**: `article_pipeline/review/__init__.py`
